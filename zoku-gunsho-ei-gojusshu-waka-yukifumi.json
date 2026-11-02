@@ -1594,6 +1594,10 @@
    "kotobagaki": ""
   }
  ],
+ "translation": {
+  "count": 7,
+  "note": "AI による現代語訳"
+ },
  "catalog": {
   "work_id": "zoku-gunsho-ei-gojusshu-waka-yukifumi",
   "work": "詠五十首和歌（大膳権大夫行文）",
@@ -1606,7 +1610,7 @@
   "blocks": 8,
   "chars": 2802,
   "poems": 98,
-  "yaku": 0,
+  "yaku": 7,
   "editions": 1,
   "updated": "2026-11-02",
   "updated_at": "2026-11-02T09:54:08+09:00"
